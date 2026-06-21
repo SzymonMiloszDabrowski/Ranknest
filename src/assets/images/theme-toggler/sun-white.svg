@@ -1,0 +1,11 @@
+<svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M17 11C17 13.1383 15.8815 15.0153 14.1976 16.0779C13.2719 16.662 12.1754 17 11 17C7.68629 17 5 14.3137 5 11C5 10.1745 5.16673 9.38792 5.46832 8.67212C6.37737 6.51459 8.5118 5 11 5C14.3137 5 17 7.68629 17 11Z" fill="white"/>
+<rect x="10" width="2" height="4" fill="white"/>
+<rect y="12" width="2" height="4" transform="rotate(-90 0 12)" fill="white"/>
+<rect x="2" y="3.41418" width="2" height="4" transform="rotate(-45 2 3.41418)" fill="white"/>
+<rect x="16" y="17.4142" width="2" height="4" transform="rotate(-45 16 17.4142)" fill="white"/>
+<rect x="18" y="12" width="2" height="4" transform="rotate(-90 18 12)" fill="white"/>
+<rect x="17.4141" y="6.24261" width="2" height="4" transform="rotate(-135 17.4141 6.24261)" fill="white"/>
+<rect x="3.41406" y="20.2426" width="2" height="4" transform="rotate(-135 3.41406 20.2426)" fill="white"/>
+<rect x="10" y="18" width="2" height="4" fill="white"/>
+</svg>
